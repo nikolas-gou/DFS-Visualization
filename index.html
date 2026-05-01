@@ -3,20 +3,50 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>DFS - Visualize</title>
+        <title>DFS Visualization</title>
         <link rel="stylesheet" href="style.css" />
     </head>
     <body>
         <div class="container">
-            <h1>DFS - Depth First Traversal</h1>
-            <p>
-                Depth-first search is an algorithm for traversing or searching
-                tree or graph data structures. The algorithm starts at the root
-                node (selecting some arbitrary node as the root node in the case
-                of a graph) and explores as far as possible along each branch
-                before backtracking.
-            </p>
+            <h1>DFS - Depth First Search Visualization</h1>
+
+            <div class="controls">
+                <label
+                    >Start Vertex:
+                    <input
+                        type="number"
+                        id="startVertex"
+                        min="0"
+                        max="3"
+                        value="2"
+                    />
+                </label>
+                <button id="runBtn">Run DFS</button>
+                <button id="resetBtn">Reset</button>
+            </div>
+
+            <div class="visualization-area">
+                <canvas id="graphCanvas" width="600" height="400"></canvas>
+            </div>
+
+            <div class="output">
+                <h3>Traversal Order:</h3>
+                <div id="result"></div>
+            </div>
+
+            <div class="legend">
+                <span class="legend-item"
+                    ><span class="box unvisited"></span> Unvisited</span
+                >
+                <span class="legend-item"
+                    ><span class="box visiting"></span> Visiting</span
+                >
+                <span class="legend-item"
+                    ><span class="box visited"></span> Visited</span
+                >
+            </div>
         </div>
+
         <script src="script.js"></script>
     </body>
 </html>
